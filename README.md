@@ -1,7 +1,13 @@
 # 👩🏻‍💻 Gustavo Soares
 
 
-Me chamo Gustavo Guimarães Soares, tenho 18 anos e sou natural do Distrito Federal Brasília. Concluí o ensino médio no CED 07, com o curso técnico em informática. Atualmente, estou cursando Engenharia de Software no UINICEUB. Sou apaixonado por tecnologia.
+Desenvolvedor Java com foco em microsserviços e Spring Framework.
+
+Possuo conhecimentos em implementação de APIs REST, além de competências em bancos de dados relacionais (PostgreSQL) e NoSQL (MongoDB). Inclui também aplicação dos princípios SOLID para garantir código limpo, modular e fácil de manter, bem como o uso de práticas de testes unitários e funcionais para assegurar a qualidade contínua das entregas.
+
+Também possuo inglês intermediário e estou aberto a oportunidades de aprendizado.
+
+Tenho facilidade em aprender novas tecnologias e busco sempre colaborar eficazmente com a equipe, visando às melhores entregas e soluções.
 
 
 ---
@@ -18,7 +24,7 @@ Me chamo Gustavo Guimarães Soares, tenho 18 anos e sou natural do Distrito Fede
 <div align="center">
 
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,java,mysql,html,css,git,github"/>
+    <img src="https://skillicons.dev/icons?i=,java,mysql,html,css,git,github"/>
   </a>
 </div>
 
