@@ -10,14 +10,6 @@ Também possuo inglês intermediário e estou aberto a oportunidades de aprendiz
 Tenho facilidade em aprender novas tecnologias e busco sempre colaborar eficazmente com a equipe, visando às melhores entregas e soluções.
 
 
----
-## 👨‍💻 Sobre mim
-
-- 🎓 Estudante de Engenharia de Software.
-- 💻 Atualmente estudando Java e lógica de programação.
-- 🐍 Também tenho interesse em Python e desenvolvimento web.
-- 🚀 Buscando desenvolver projetos práticos e construir meu portfólio.
-- 🎯 Meu objetivo é me tornar um desenvolvedor de software.
 
 ### 🤖 Linguagens e Tecnologias
 
