@@ -1,4 +1,4 @@
-# 👩🏻‍💻 Gustavo Soares
+# 👩🏻‍💻 Gustavo Guimarães
 
 
 Desenvolvedor Java com foco em microsserviços e Spring Framework.
